@@ -42,8 +42,8 @@ IOSかAndroidで動作
 ---
 
 ##<a name="control"></a>5. 操作方法
-<img src="https://github.com/ponJuice/RunGame/wiki/image/specification1.png" width="500">
-<img src="https://github.com/ponJuice/RunGame/wiki/image/specification2.png" width="500">
+<img src="https://github.com/ETeamGames/RunGame/wiki/image/specification1.png" width="500">
+<img src="https://github.com/ETeamGames/RunGame/wiki/image/specification2.png" width="500">
 ---
 
 ---
