@@ -26,7 +26,7 @@
 
 ###<a name="decided_gimmick"></a>決定ギミック
 
-- [ゲーム仕様/ギミック項](https://github.com/ponJuice/RunGame/wiki/Specification#gimic)を参照
+- [[ゲーム仕様/ギミック項|Specification#gimic]]を参照
 
 ###<a name="proposal_gimmick"></a>提案ギミック、仕様
 
