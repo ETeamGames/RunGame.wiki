@@ -1,7 +1,7 @@
 - [[Home|Home]]
 - [[会議|Conference]]
 - [[仕様|Specification]]
-  - [[設定|]]
+  - [[設定|Configuration]]
      - [[背景設定|Background]]
      - [[ストーリ|Story]]
      - [[キャラクタ|Characters]]
