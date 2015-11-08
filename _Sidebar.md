@@ -1,7 +1,12 @@
 - [[Home|Home]]
 - [[会議|Conference]]
 - [[仕様|Specification]]
-- [[キャラクタ|Characters]]
+  - [[設定|]]
+     - [[背景設定|Background]]
+     - [[ストーリ|Story]]
+     - [[キャラクタ|Characters]]
+  - [[ステージ|]]
+  - [[ギミック|Gimmick]]
 - [[イメージ|Images]]
 - [[参考サイト|References]]
 - [サイドバー編集]()
