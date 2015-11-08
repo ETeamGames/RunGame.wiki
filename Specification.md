@@ -55,7 +55,7 @@ IOSかAndroidで動作
 ---
 
 ##<a name="gimic"></a>6. ギミック
-[こちら|Gimmick]を参照
+[[こちら|Gimmick]]を参照
 
 ---
 ---
