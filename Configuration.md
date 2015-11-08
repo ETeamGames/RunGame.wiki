@@ -1,3 +1,3 @@
-- [背景設定|Background]
-- [ストーリー|Story]
-- [キャラクタ|Characters]
+- [[背景設定|Background]]
+- [[ストーリー|Story]]
+- [[キャラクタ|Characters]]
