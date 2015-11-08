@@ -9,4 +9,4 @@
   - [[ギミック|Gimmick]]
 - [[イメージ|Images]]
 - [[参考サイト|References]]
-- [サイドバー編集]()
+- [サイドバー編集](https://github.com/ETeamGames/RunGame/wiki/_Sidebar/_edit)
