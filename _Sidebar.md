@@ -5,7 +5,7 @@
      - [[背景設定|Background]]
      - [[ストーリ|Story]]
      - [[キャラクタ|Characters]]
-  - [[ステージ|]]
+  - [[ステージ|Stage]]
   - [[ギミック|Gimmick]]
 - [[イメージ|Images]]
 - [[参考サイト|References]]
