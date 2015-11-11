@@ -1,2 +1,3 @@
 開発で参考にしたサイトなどを載せようかなと
+- [Unity-マニュアル](http://docs.unity3d.com/ja/current/Manual/UnityManualRestructured.html)
 - [衝突判定関連](http://0310unity.hateblo.jp/entry/collision_detection_1)
