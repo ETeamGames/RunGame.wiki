@@ -2,3 +2,4 @@
 - [Unity-マニュアル](http://docs.unity3d.com/ja/current/Manual/UnityManualRestructured.html)
 - [Unityちゃん2D_Game](http://hiyotama.hatenablog.com/entry/2015/06/12/153523)
 - [衝突判定関連](http://0310unity.hateblo.jp/entry/collision_detection_1)
+- [Update/FixedUpdate] (http://programming-ios.com/unity-update-fixedupdate-difference/)
